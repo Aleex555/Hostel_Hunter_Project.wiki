@@ -7,8 +7,8 @@ Bienvenido a la wiki del proyecto Hostel Hunter, donde encontrarás información
 A continuación, se presenta un resumen de los sprints planificados, incluyendo las fechas de inicio y finalización, junto con las horas totales dedicadas en cada uno.
 
 ### Sprint 1
-- **Fechas**: 18 de marzo de 2024 - 5 de abril de 2024
-- **Horas totales dedicadas**: 54 horas
+- **Fechas**: 2 de abril de 2024 - 5 de abril de 2024
+- **Horas totales dedicadas**: 18 horas
 
 ### Sprint 2
 - **Fechas**: 8 de abril de 2024 - 19 de abril de 2024
